@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "No visits registered yet.",
 	"ADMIN_NO_DATABASE": "No database is connected, so the numbers are only kept until the server restarts. Connect MongoDB (MONGODB_URI) / Upstash Redis in Vercel to keep them.",
 	"ADMIN_LOAD_ERROR": "Could not load the numbers.",
-	"ADMIN_PRIVACY_NOTE": "Visitors to the front page are counted without cookies. Someone who changes language is counted in each language they view."
+	"ADMIN_PRIVACY_NOTE": "Visitors to the front page are counted without cookies. Someone who changes language is counted in each language they view.",
+	"GUIDELINES": [
+		{
+			"title": "How to diagnose",
+			"blocks": [
+				{
+					"text": "Consider endometriosis with one or more of the following symptoms:",
+					"items": [
+						"Severe menstrual pain.",
+						"Chronic pelvic pain.",
+						"Pain during intercourse.",
+						"Pain on defecation or urination.",
+						"Infertility.",
+						"Cycle-related bowel or urinary symptoms."
+					]
+				},
+				{
+					"heading": "Diagnostic work-up:",
+					"items": [
+						"Map symptoms and medical history.",
+						"Perform a gynaecological examination and consider transvaginal ultrasound.",
+						"Consider MRI if deep endometriosis is suspected.",
+						"Consider laparoscopy with persistent suspicion and insufficient effect of medical treatment."
+					]
+				},
+				{
+					"note": [
+						"Normal findings on ultrasound or MRI do not rule out endometriosis.",
+						"Blood tests, including CA-125, are not recommended for making the diagnosis."
+					]
+				}
+			]
+		},
+		{
+			"title": "Treatment and medication",
+			"blocks": [
+				{
+					"heading": "First-line medication",
+					"text": "Treatment is tailored to symptoms, pregnancy wishes and the patient's preferences.",
+					"items": [
+						"NSAIDs and/or paracetamol for pain relief.",
+						"Combined hormonal contraception, possibly as continuous treatment.",
+						"Progestogens, including the hormonal IUD."
+					]
+				},
+				{
+					"heading": "Treatment with insufficient effect",
+					"items": [
+						"Consider alternative hormonal treatment.",
+						"Consider GnRH agonists or GnRH antagonists as second-line treatment.",
+						"Consider adding add-back therapy where relevant.",
+						"Consider surgical treatment for persistent symptoms.",
+						"Consider multidisciplinary pain management."
+					]
+				},
+				{
+					"note": [
+						"With an active wish for pregnancy, the treatment strategy must be adapted. Hormonal suppression does not improve fertility."
+					]
+				}
+			]
+		},
+		{
+			"title": "Recommendations",
+			"blocks": [
+				{
+					"text": "Recommendations based on clinical guidelines.",
+					"items": [
+						"Tailor treatment to the individual.",
+						"Recommend regular logging of pain and other symptoms.",
+						"Follow up treatment effect and side effects.",
+						"Map the impact on quality of life, work and daily activities.",
+						"Map pregnancy wishes and any fertility problems.",
+						"Consider physiotherapy and multidisciplinary pain management for long-lasting symptoms.",
+						"Refer to a gynaecologist with persistent symptoms or insufficient treatment effect.",
+						"Refer to a specialised centre if deep or extensive endometriosis is suspected.",
+						"Consider hormonal treatment after surgery if pregnancy is not wanted right away."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Professional sources:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

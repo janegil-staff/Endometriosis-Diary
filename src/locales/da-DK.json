@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Ingen besøg registreret endnu.",
 	"ADMIN_NO_DATABASE": "Der er ikke forbundet nogen database, så tallene gemmes kun, indtil serveren genstartes. Forbind MongoDB (MONGODB_URI) / Upstash Redis i Vercel for at beholde dem.",
 	"ADMIN_LOAD_ERROR": "Tallene kunne ikke hentes.",
-	"ADMIN_PRIVACY_NOTE": "Besøgende på forsiden tælles uden cookies. Den, der skifter sprog, tælles i hvert sprog, de ser siden på."
+	"ADMIN_PRIVACY_NOTE": "Besøgende på forsiden tælles uden cookies. Den, der skifter sprog, tælles i hvert sprog, de ser siden på.",
+	"GUIDELINES": [
+		{
+			"title": "Sådan stilles diagnosen",
+			"blocks": [
+				{
+					"text": "Overvej endometriose ved et eller flere af følgende symptomer:",
+					"items": [
+						"Udtalte menstruationssmerter.",
+						"Kroniske bækkensmerter.",
+						"Smerter ved samleje.",
+						"Smerter ved afføring eller vandladning.",
+						"Infertilitet.",
+						"Cyklusrelaterede symptomer fra tarm eller urinveje."
+					]
+				},
+				{
+					"heading": "Diagnostisk udredning:",
+					"items": [
+						"Kortlæg symptomer og sygehistorie.",
+						"Udfør gynækologisk undersøgelse og overvej vaginal ultralyd.",
+						"Overvej MR-scanning ved mistanke om dyb endometriose.",
+						"Overvej laparoskopi ved vedvarende mistanke og utilstrækkelig effekt af medicinsk behandling."
+					]
+				},
+				{
+					"note": [
+						"Normale fund ved ultralyd eller MR-scanning udelukker ikke endometriose.",
+						"Blodprøver, herunder CA-125, anbefales ikke til at stille diagnosen."
+					]
+				}
+			]
+		},
+		{
+			"title": "Behandling og medicin",
+			"blocks": [
+				{
+					"heading": "Medicinvalg ved førstegangsbehandling",
+					"text": "Behandlingen tilpasses symptomer, graviditetsønske og patientens præferencer.",
+					"items": [
+						"NSAID og/eller paracetamol som smertelindring.",
+						"Kombineret hormonel prævention, eventuelt som kontinuerlig behandling.",
+						"Gestagener, herunder hormonspiral."
+					]
+				},
+				{
+					"heading": "Behandling ved utilstrækkelig effekt",
+					"items": [
+						"Overvej anden hormonel behandling.",
+						"Overvej GnRH-agonister eller GnRH-antagonister som andenlinjebehandling.",
+						"Overvej supplerende add-back-behandling, hvor det er relevant.",
+						"Overvej kirurgisk behandling ved vedvarende gener.",
+						"Overvej tværfaglig smertebehandling."
+					]
+				},
+				{
+					"note": [
+						"Ved aktivt graviditetsønske skal behandlingsstrategien tilpasses. Hormonel suppression forbedrer ikke fertiliteten."
+					]
+				}
+			]
+		},
+		{
+			"title": "Anbefalinger",
+			"blocks": [
+				{
+					"text": "Anbefalinger baseret på kliniske retningslinjer.",
+					"items": [
+						"Tilpas behandlingen individuelt.",
+						"Anbefal regelmæssig registrering af smerter og andre symptomer.",
+						"Følg op på behandlingseffekt og bivirkninger.",
+						"Kortlæg påvirkningen af livskvalitet, arbejde og daglige aktiviteter.",
+						"Kortlæg graviditetsønske og eventuelle fertilitetsproblemer.",
+						"Overvej fysioterapi og tværfaglig smertebehandling ved langvarige gener.",
+						"Henvis til gynækolog ved vedvarende symptomer eller utilstrækkelig behandlingseffekt.",
+						"Henvis til et specialiseret behandlingsmiljø ved mistanke om dyb eller udbredt endometriose.",
+						"Overvej hormonel behandling efter kirurgi, hvis graviditet ikke ønskes umiddelbart."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Faglige kilder:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

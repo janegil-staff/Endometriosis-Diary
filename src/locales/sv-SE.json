@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Inga besök registrerade ännu.",
 	"ADMIN_NO_DATABASE": "Ingen databas är ansluten, så siffrorna sparas bara tills servern startas om. Anslut MongoDB (MONGODB_URI) / Upstash Redis i Vercel för att behålla dem.",
 	"ADMIN_LOAD_ERROR": "Det gick inte att hämta siffrorna.",
-	"ADMIN_PRIVACY_NOTE": "Besökare på startsidan räknas utan cookies. Den som byter språk räknas i varje språk de visar sidan på."
+	"ADMIN_PRIVACY_NOTE": "Besökare på startsidan räknas utan cookies. Den som byter språk räknas i varje språk de visar sidan på.",
+	"GUIDELINES": [
+		{
+			"title": "Så ställs diagnosen",
+			"blocks": [
+				{
+					"text": "Överväg endometrios vid ett eller flera av följande symtom:",
+					"items": [
+						"Uttalad mensvärk.",
+						"Kronisk bäckensmärta.",
+						"Smärta vid samlag.",
+						"Smärta vid tarmtömning eller vattenkastning.",
+						"Infertilitet.",
+						"Cykelrelaterade symtom från tarm eller urinvägar."
+					]
+				},
+				{
+					"heading": "Diagnostisk utredning:",
+					"items": [
+						"Kartlägg symtom och sjukhistoria.",
+						"Utför gynekologisk undersökning och överväg vaginalt ultraljud.",
+						"Överväg MR vid misstanke om djup endometrios.",
+						"Överväg laparoskopi vid kvarstående misstanke och otillräcklig effekt av medicinsk behandling."
+					]
+				},
+				{
+					"note": [
+						"Normala fynd vid ultraljud eller MR utesluter inte endometrios.",
+						"Blodprover, inklusive CA-125, rekommenderas inte för att ställa diagnosen."
+					]
+				}
+			]
+		},
+		{
+			"title": "Behandling och läkemedel",
+			"blocks": [
+				{
+					"heading": "Läkemedelsval vid förstahandsbehandling",
+					"text": "Behandlingen anpassas efter symtom, graviditetsönskan och patientens preferenser.",
+					"items": [
+						"NSAID och/eller paracetamol som smärtlindring.",
+						"Kombinerade hormonella preventivmedel, eventuellt som kontinuerlig behandling.",
+						"Gestagener, inklusive hormonspiral."
+					]
+				},
+				{
+					"heading": "Behandling vid otillräcklig effekt",
+					"items": [
+						"Överväg alternativ hormonell behandling.",
+						"Överväg GnRH-agonister eller GnRH-antagonister som andrahandsbehandling.",
+						"Överväg tillägg av add-back-behandling när det är aktuellt.",
+						"Överväg kirurgisk behandling vid kvarstående besvär.",
+						"Överväg multidisciplinär smärtbehandling."
+					]
+				},
+				{
+					"note": [
+						"Vid aktiv graviditetsönskan måste behandlingsstrategin anpassas. Hormonell suppression förbättrar inte fertiliteten."
+					]
+				}
+			]
+		},
+		{
+			"title": "Rekommendationer",
+			"blocks": [
+				{
+					"text": "Rekommendationer baserade på kliniska riktlinjer.",
+					"items": [
+						"Anpassa behandlingen individuellt.",
+						"Rekommendera regelbunden registrering av smärta och andra symtom.",
+						"Följ upp behandlingseffekt och biverkningar.",
+						"Kartlägg påverkan på livskvalitet, arbete och dagliga aktiviteter.",
+						"Kartlägg graviditetsönskan och eventuella fertilitetsproblem.",
+						"Överväg fysioterapi och multidisciplinär smärtbehandling vid långvariga besvär.",
+						"Remittera till gynekolog vid kvarstående symtom eller otillräcklig behandlingseffekt.",
+						"Remittera till specialiserad vårdenhet vid misstanke om djup eller omfattande endometrios.",
+						"Överväg hormonell behandling efter kirurgi om graviditet inte önskas omedelbart."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Medicinska källor:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

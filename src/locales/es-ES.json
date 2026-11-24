@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Aún no hay visitas registradas.",
 	"ADMIN_NO_DATABASE": "No hay ninguna base de datos conectada, así que las cifras solo se conservan hasta que se reinicie el servidor. Conecta MongoDB (MONGODB_URI) / Upstash Redis en Vercel para conservarlas.",
 	"ADMIN_LOAD_ERROR": "No se pudieron cargar las cifras.",
-	"ADMIN_PRIVACY_NOTE": "Los visitantes de la página de inicio se cuentan sin cookies. Quien cambia de idioma se cuenta en cada idioma que consulta."
+	"ADMIN_PRIVACY_NOTE": "Los visitantes de la página de inicio se cuentan sin cookies. Quien cambia de idioma se cuenta en cada idioma que consulta.",
+	"GUIDELINES": [
+		{
+			"title": "Cómo diagnosticar",
+			"blocks": [
+				{
+					"text": "Considere la endometriosis ante uno o más de los siguientes síntomas:",
+					"items": [
+						"Dolor menstrual intenso.",
+						"Dolor pélvico crónico.",
+						"Dolor durante las relaciones sexuales.",
+						"Dolor al defecar o al orinar.",
+						"Infertilidad.",
+						"Síntomas intestinales o urinarios relacionados con el ciclo."
+					]
+				},
+				{
+					"heading": "Estudio diagnóstico:",
+					"items": [
+						"Evalúe los síntomas y la historia clínica.",
+						"Realice una exploración ginecológica y considere una ecografía transvaginal.",
+						"Considere una resonancia magnética si se sospecha endometriosis profunda.",
+						"Considere la laparoscopia ante una sospecha persistente y una respuesta insuficiente al tratamiento médico."
+					]
+				},
+				{
+					"note": [
+						"Unos hallazgos normales en la ecografía o la resonancia magnética no descartan la endometriosis.",
+						"No se recomiendan los análisis de sangre, incluido el CA-125, para establecer el diagnóstico."
+					]
+				}
+			]
+		},
+		{
+			"title": "Tratamiento y medicación",
+			"blocks": [
+				{
+					"heading": "Tratamiento farmacológico de primera línea",
+					"text": "El tratamiento se adapta a los síntomas, al deseo de embarazo y a las preferencias de la paciente.",
+					"items": [
+						"AINE y/o paracetamol para el alivio del dolor.",
+						"Anticonceptivos hormonales combinados, si procede en pauta continua.",
+						"Progestágenos, incluido el DIU hormonal."
+					]
+				},
+				{
+					"heading": "Tratamiento ante una respuesta insuficiente",
+					"items": [
+						"Considere un tratamiento hormonal alternativo.",
+						"Considere agonistas o antagonistas de la GnRH como tratamiento de segunda línea.",
+						"Considere añadir terapia add-back cuando proceda.",
+						"Considere el tratamiento quirúrgico si los síntomas persisten.",
+						"Considere un tratamiento multidisciplinar del dolor."
+					]
+				},
+				{
+					"note": [
+						"Ante un deseo activo de embarazo, la estrategia de tratamiento debe adaptarse. La supresión hormonal no mejora la fertilidad."
+					]
+				}
+			]
+		},
+		{
+			"title": "Recomendaciones",
+			"blocks": [
+				{
+					"text": "Recomendaciones basadas en guías clínicas.",
+					"items": [
+						"Individualice el tratamiento.",
+						"Recomiende el registro regular del dolor y de otros síntomas.",
+						"Haga seguimiento de la eficacia del tratamiento y de los efectos adversos.",
+						"Evalúe el impacto en la calidad de vida, el trabajo y las actividades diarias.",
+						"Evalúe el deseo de embarazo y los posibles problemas de fertilidad.",
+						"Considere fisioterapia y tratamiento multidisciplinar del dolor si los síntomas son de larga duración.",
+						"Derive a ginecología si los síntomas persisten o la respuesta al tratamiento es insuficiente.",
+						"Derive a una unidad especializada si se sospecha endometriosis profunda o extensa.",
+						"Considere tratamiento hormonal tras la cirugía si no se desea un embarazo inmediato."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Fuentes científicas:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

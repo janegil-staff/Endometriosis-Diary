@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Ainda não há visitas registadas.",
 	"ADMIN_NO_DATABASE": "Não há nenhuma base de dados ligada, por isso os números só são guardados até o servidor reiniciar. Ligue o MongoDB (MONGODB_URI) / Upstash Redis no Vercel para os guardar.",
 	"ADMIN_LOAD_ERROR": "Não foi possível carregar os números.",
-	"ADMIN_PRIVACY_NOTE": "Os visitantes da página inicial são contados sem cookies. Quem muda de idioma é contado em cada idioma que vê."
+	"ADMIN_PRIVACY_NOTE": "Os visitantes da página inicial são contados sem cookies. Quem muda de idioma é contado em cada idioma que vê.",
+	"GUIDELINES": [
+		{
+			"title": "Como diagnosticar",
+			"blocks": [
+				{
+					"text": "Considere endometriose perante um ou mais dos seguintes sintomas:",
+					"items": [
+						"Dores menstruais intensas.",
+						"Dor pélvica crónica.",
+						"Dor durante as relações sexuais.",
+						"Dor ao defecar ou ao urinar.",
+						"Infertilidade.",
+						"Sintomas intestinais ou urinários relacionados com o ciclo."
+					]
+				},
+				{
+					"heading": "Avaliação diagnóstica:",
+					"items": [
+						"Avalie os sintomas e a história clínica.",
+						"Realize um exame ginecológico e considere uma ecografia transvaginal.",
+						"Considere uma ressonância magnética perante suspeita de endometriose profunda.",
+						"Considere uma laparoscopia perante suspeita persistente e eficácia insuficiente do tratamento médico."
+					]
+				},
+				{
+					"note": [
+						"Achados normais na ecografia ou na ressonância magnética não excluem endometriose.",
+						"As análises ao sangue, incluindo o CA-125, não são recomendadas para estabelecer o diagnóstico."
+					]
+				}
+			]
+		},
+		{
+			"title": "Tratamento e medicação",
+			"blocks": [
+				{
+					"heading": "Tratamento farmacológico de primeira linha",
+					"text": "O tratamento é adaptado aos sintomas, ao desejo de gravidez e às preferências da doente.",
+					"items": [
+						"AINE e/ou paracetamol para alívio da dor.",
+						"Contraceção hormonal combinada, eventualmente em regime contínuo.",
+						"Progestativos, incluindo o DIU hormonal."
+					]
+				},
+				{
+					"heading": "Tratamento perante eficácia insuficiente",
+					"items": [
+						"Considere um tratamento hormonal alternativo.",
+						"Considere agonistas ou antagonistas da GnRH como tratamento de segunda linha.",
+						"Considere adicionar terapêutica add-back quando indicado.",
+						"Considere tratamento cirúrgico perante queixas persistentes.",
+						"Considere tratamento multidisciplinar da dor."
+					]
+				},
+				{
+					"note": [
+						"Perante um desejo ativo de gravidez, a estratégia de tratamento deve ser adaptada. A supressão hormonal não melhora a fertilidade."
+					]
+				}
+			]
+		},
+		{
+			"title": "Recomendações",
+			"blocks": [
+				{
+					"text": "Recomendações baseadas em normas de orientação clínica.",
+					"items": [
+						"Individualize o tratamento.",
+						"Recomende o registo regular da dor e de outros sintomas.",
+						"Acompanhe a eficácia do tratamento e os efeitos secundários.",
+						"Avalie o impacto na qualidade de vida, no trabalho e nas atividades diárias.",
+						"Avalie o desejo de gravidez e eventuais problemas de fertilidade.",
+						"Considere fisioterapia e tratamento multidisciplinar da dor perante queixas prolongadas.",
+						"Referencie para ginecologia perante sintomas persistentes ou eficácia insuficiente do tratamento.",
+						"Referencie para um centro especializado perante suspeita de endometriose profunda ou extensa.",
+						"Considere tratamento hormonal após a cirurgia se a gravidez não for desejada de imediato."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Fontes científicas:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

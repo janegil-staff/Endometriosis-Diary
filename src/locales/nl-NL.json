@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Nog geen bezoeken geregistreerd.",
 	"ADMIN_NO_DATABASE": "Er is geen database gekoppeld, dus de cijfers blijven alleen bewaard tot de server opnieuw start. Koppel MongoDB (MONGODB_URI) / Upstash Redis in Vercel om ze te bewaren.",
 	"ADMIN_LOAD_ERROR": "De cijfers konden niet worden geladen.",
-	"ADMIN_PRIVACY_NOTE": "Bezoekers van de startpagina worden geteld zonder cookies. Wie van taal wisselt, wordt geteld in elke taal die hij bekijkt."
+	"ADMIN_PRIVACY_NOTE": "Bezoekers van de startpagina worden geteld zonder cookies. Wie van taal wisselt, wordt geteld in elke taal die hij bekijkt.",
+	"GUIDELINES": [
+		{
+			"title": "Diagnose stellen",
+			"blocks": [
+				{
+					"text": "Overweeg endometriose bij een of meer van de volgende symptomen:",
+					"items": [
+						"Hevige menstruatiepijn.",
+						"Chronische bekkenpijn.",
+						"Pijn bij geslachtsgemeenschap.",
+						"Pijn bij de ontlasting of bij het plassen.",
+						"Infertiliteit.",
+						"Cyclusgebonden klachten van darm of urinewegen."
+					]
+				},
+				{
+					"heading": "Diagnostisch onderzoek:",
+					"items": [
+						"Breng klachten en voorgeschiedenis in kaart.",
+						"Verricht gynaecologisch onderzoek en overweeg een transvaginale echo.",
+						"Overweeg een MRI bij verdenking op diepe endometriose.",
+						"Overweeg een laparoscopie bij aanhoudende verdenking en onvoldoende effect van medicamenteuze behandeling."
+					]
+				},
+				{
+					"note": [
+						"Normale bevindingen bij echo of MRI sluiten endometriose niet uit.",
+						"Bloedonderzoek, waaronder CA-125, wordt niet aanbevolen om de diagnose te stellen."
+					]
+				}
+			]
+		},
+		{
+			"title": "Behandeling en medicatie",
+			"blocks": [
+				{
+					"heading": "Eerstekeusmedicatie",
+					"text": "De behandeling wordt afgestemd op klachten, kinderwens en voorkeuren van de patiënt.",
+					"items": [
+						"NSAID's en/of paracetamol als pijnstilling.",
+						"Gecombineerde hormonale anticonceptie, eventueel continu gebruikt.",
+						"Progestagenen, waaronder het hormoonspiraaltje."
+					]
+				},
+				{
+					"heading": "Behandeling bij onvoldoende effect",
+					"items": [
+						"Overweeg een andere hormonale behandeling.",
+						"Overweeg GnRH-agonisten of GnRH-antagonisten als tweedelijnsbehandeling.",
+						"Overweeg toevoeging van add-backtherapie waar nodig.",
+						"Overweeg chirurgische behandeling bij aanhoudende klachten.",
+						"Overweeg multidisciplinaire pijnbehandeling."
+					]
+				},
+				{
+					"note": [
+						"Bij een actieve kinderwens moet de behandelstrategie worden aangepast. Hormonale onderdrukking verbetert de vruchtbaarheid niet."
+					]
+				}
+			]
+		},
+		{
+			"title": "Aanbevelingen",
+			"blocks": [
+				{
+					"text": "Aanbevelingen gebaseerd op klinische richtlijnen.",
+					"items": [
+						"Stem de behandeling individueel af.",
+						"Adviseer pijn en andere klachten regelmatig bij te houden.",
+						"Volg het effect en de bijwerkingen van de behandeling op.",
+						"Breng de impact op kwaliteit van leven, werk en dagelijkse activiteiten in kaart.",
+						"Breng kinderwens en eventuele vruchtbaarheidsproblemen in kaart.",
+						"Overweeg fysiotherapie en multidisciplinaire pijnbehandeling bij langdurige klachten.",
+						"Verwijs naar een gynaecoloog bij aanhoudende klachten of onvoldoende effect van de behandeling.",
+						"Verwijs naar een gespecialiseerd centrum bij verdenking op diepe of uitgebreide endometriose.",
+						"Overweeg hormonale behandeling na een operatie als zwangerschap niet direct gewenst is."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Wetenschappelijke bronnen:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

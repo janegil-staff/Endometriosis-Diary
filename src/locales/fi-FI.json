@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Käyntejä ei ole vielä kirjattu.",
 	"ADMIN_NO_DATABASE": "Tietokantaa ei ole yhdistetty, joten luvut säilyvät vain palvelimen uudelleenkäynnistykseen asti. Yhdistä MongoDB (MONGODB_URI) / Upstash Redis Vercelissä säilyttääksesi ne.",
 	"ADMIN_LOAD_ERROR": "Lukuja ei voitu ladata.",
-	"ADMIN_PRIVACY_NOTE": "Etusivun kävijät lasketaan ilman evästeitä. Kielen vaihtaja lasketaan jokaiselle kielelle, jolla hän katsoo sivua."
+	"ADMIN_PRIVACY_NOTE": "Etusivun kävijät lasketaan ilman evästeitä. Kielen vaihtaja lasketaan jokaiselle kielelle, jolla hän katsoo sivua.",
+	"GUIDELINES": [
+		{
+			"title": "Diagnoosin tekeminen",
+			"blocks": [
+				{
+					"text": "Harkitse endometrioosia, jos potilaalla on yksi tai useampi seuraavista oireista:",
+					"items": [
+						"Voimakkaat kuukautiskivut.",
+						"Krooninen lantiokipu.",
+						"Yhdyntäkivut.",
+						"Kipu ulostaessa tai virtsatessa.",
+						"Hedelmättömyys.",
+						"Kuukautiskiertoon liittyvät suolisto- tai virtsatieoireet."
+					]
+				},
+				{
+					"heading": "Diagnostiset tutkimukset:",
+					"items": [
+						"Selvitä oireet ja esitiedot.",
+						"Tee gynekologinen tutkimus ja harkitse emättimen kautta tehtävää ultraäänitutkimusta.",
+						"Harkitse magneettikuvausta, jos epäillään syvää endometrioosia.",
+						"Harkitse laparoskopiaa, jos epäily jatkuu eikä lääkehoito tehoa riittävästi."
+					]
+				},
+				{
+					"note": [
+						"Normaali ultraääni- tai magneettikuvauslöydös ei sulje pois endometrioosia.",
+						"Verikokeita, CA-125 mukaan lukien, ei suositella diagnoosin tekemiseen."
+					]
+				}
+			]
+		},
+		{
+			"title": "Hoito ja lääkkeet",
+			"blocks": [
+				{
+					"heading": "Ensivaiheen lääkehoito",
+					"text": "Hoito sovitetaan oireiden, raskaustoiveen ja potilaan toiveiden mukaan.",
+					"items": [
+						"Tulehduskipulääkkeet ja/tai parasetamoli kivunlievitykseen.",
+						"Yhdistelmäehkäisy, tarvittaessa jatkuvana hoitona.",
+						"Progestiinit, mukaan lukien hormonikierukka."
+					]
+				},
+				{
+					"heading": "Hoito, kun teho on riittämätön",
+					"items": [
+						"Harkitse vaihtoehtoista hormonihoitoa.",
+						"Harkitse GnRH-agonisteja tai GnRH-antagonisteja toisen linjan hoitona.",
+						"Harkitse add-back-hoidon lisäämistä tarvittaessa.",
+						"Harkitse kirurgista hoitoa, jos oireet jatkuvat.",
+						"Harkitse moniammatillista kivunhoitoa."
+					]
+				},
+				{
+					"note": [
+						"Jos potilaalla on aktiivinen raskaustoive, hoitostrategiaa on mukautettava. Hormonaalinen suppressio ei paranna hedelmällisyyttä."
+					]
+				}
+			]
+		},
+		{
+			"title": "Suositukset",
+			"blocks": [
+				{
+					"text": "Kliinisiin hoitosuosituksiin perustuvat suositukset.",
+					"items": [
+						"Yksilöi hoito.",
+						"Suosittele kivun ja muiden oireiden säännöllistä kirjaamista.",
+						"Seuraa hoidon tehoa ja haittavaikutuksia.",
+						"Selvitä vaikutukset elämänlaatuun, työhön ja päivittäisiin toimintoihin.",
+						"Selvitä raskaustoive ja mahdolliset hedelmällisyysongelmat.",
+						"Harkitse fysioterapiaa ja moniammatillista kivunhoitoa pitkäaikaisissa oireissa.",
+						"Lähetä gynekologille, jos oireet jatkuvat tai hoidon teho on riittämätön.",
+						"Lähetä erikoistuneeseen hoitoyksikköön, jos epäillään syvää tai laajaa endometrioosia.",
+						"Harkitse hormonihoitoa leikkauksen jälkeen, jos raskautta ei toivota heti."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Lähteet:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

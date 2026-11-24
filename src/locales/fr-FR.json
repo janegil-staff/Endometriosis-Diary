@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Aucune visite enregistrée pour le moment.",
 	"ADMIN_NO_DATABASE": "Aucune base de données n'est connectée : les chiffres ne sont conservés que jusqu'au redémarrage du serveur. Connectez MongoDB (MONGODB_URI) / Upstash Redis dans Vercel pour les conserver.",
 	"ADMIN_LOAD_ERROR": "Impossible de charger les chiffres.",
-	"ADMIN_PRIVACY_NOTE": "Les visiteurs de la page d'accueil sont comptés sans cookies. Une personne qui change de langue est comptée dans chaque langue consultée."
+	"ADMIN_PRIVACY_NOTE": "Les visiteurs de la page d'accueil sont comptés sans cookies. Une personne qui change de langue est comptée dans chaque langue consultée.",
+	"GUIDELINES": [
+		{
+			"title": "Comment poser le diagnostic",
+			"blocks": [
+				{
+					"text": "Envisager une endométriose devant un ou plusieurs des symptômes suivants :",
+					"items": [
+						"Douleurs menstruelles importantes.",
+						"Douleurs pelviennes chroniques.",
+						"Douleurs pendant les rapports sexuels.",
+						"Douleurs à la défécation ou à la miction.",
+						"Infertilité.",
+						"Symptômes digestifs ou urinaires liés au cycle."
+					]
+				},
+				{
+					"heading": "Bilan diagnostique :",
+					"items": [
+						"Recueillir les symptômes et les antécédents médicaux.",
+						"Réaliser un examen gynécologique et envisager une échographie endovaginale.",
+						"Envisager une IRM en cas de suspicion d'endométriose profonde.",
+						"Envisager une cœlioscopie en cas de suspicion persistante et d'efficacité insuffisante du traitement médical."
+					]
+				},
+				{
+					"note": [
+						"Une échographie ou une IRM normale n'exclut pas une endométriose.",
+						"Les analyses sanguines, y compris le CA-125, ne sont pas recommandées pour poser le diagnostic."
+					]
+				}
+			]
+		},
+		{
+			"title": "Traitement et médicaments",
+			"blocks": [
+				{
+					"heading": "Traitement médicamenteux de première intention",
+					"text": "Le traitement est adapté aux symptômes, au désir de grossesse et aux préférences de la patiente.",
+					"items": [
+						"AINS et/ou paracétamol pour soulager la douleur.",
+						"Contraception hormonale combinée, éventuellement en continu.",
+						"Progestatifs, y compris le DIU hormonal."
+					]
+				},
+				{
+					"heading": "Traitement en cas d'efficacité insuffisante",
+					"items": [
+						"Envisager un autre traitement hormonal.",
+						"Envisager des agonistes ou des antagonistes de la GnRH en deuxième intention.",
+						"Envisager l'ajout d'une add-back thérapie si nécessaire.",
+						"Envisager un traitement chirurgical en cas de symptômes persistants.",
+						"Envisager une prise en charge pluridisciplinaire de la douleur."
+					]
+				},
+				{
+					"note": [
+						"En cas de désir de grossesse actif, la stratégie thérapeutique doit être adaptée. La suppression hormonale n'améliore pas la fertilité."
+					]
+				}
+			]
+		},
+		{
+			"title": "Recommandations",
+			"blocks": [
+				{
+					"text": "Recommandations fondées sur les lignes directrices cliniques.",
+					"items": [
+						"Adapter le traitement à chaque patiente.",
+						"Recommander de noter régulièrement la douleur et les autres symptômes.",
+						"Suivre l'efficacité du traitement et les effets indésirables.",
+						"Évaluer le retentissement sur la qualité de vie, le travail et les activités quotidiennes.",
+						"Évaluer le désir de grossesse et d'éventuels problèmes de fertilité.",
+						"Envisager la kinésithérapie et une prise en charge pluridisciplinaire de la douleur en cas de symptômes prolongés.",
+						"Orienter vers un gynécologue en cas de symptômes persistants ou d'efficacité insuffisante du traitement.",
+						"Orienter vers un centre spécialisé en cas de suspicion d'endométriose profonde ou étendue.",
+						"Envisager un traitement hormonal après la chirurgie si une grossesse n'est pas souhaitée dans l'immédiat."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Sources scientifiques :",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Nessuna visita registrata finora.",
 	"ADMIN_NO_DATABASE": "Nessun database è collegato, quindi i numeri vengono conservati solo fino al riavvio del server. Collega MongoDB (MONGODB_URI) / Upstash Redis in Vercel per conservarli.",
 	"ADMIN_LOAD_ERROR": "Impossibile caricare i numeri.",
-	"ADMIN_PRIVACY_NOTE": "I visitatori della pagina iniziale vengono contati senza cookie. Chi cambia lingua viene contato in ogni lingua che visualizza."
+	"ADMIN_PRIVACY_NOTE": "I visitatori della pagina iniziale vengono contati senza cookie. Chi cambia lingua viene contato in ogni lingua che visualizza.",
+	"GUIDELINES": [
+		{
+			"title": "Come porre la diagnosi",
+			"blocks": [
+				{
+					"text": "Considerare l'endometriosi in presenza di uno o più dei seguenti sintomi:",
+					"items": [
+						"Dolore mestruale intenso.",
+						"Dolore pelvico cronico.",
+						"Dolore durante i rapporti sessuali.",
+						"Dolore alla defecazione o alla minzione.",
+						"Infertilità.",
+						"Sintomi intestinali o urinari correlati al ciclo."
+					]
+				},
+				{
+					"heading": "Percorso diagnostico:",
+					"items": [
+						"Valutare i sintomi e l'anamnesi.",
+						"Eseguire una visita ginecologica e considerare un'ecografia transvaginale.",
+						"Considerare una risonanza magnetica in caso di sospetta endometriosi profonda.",
+						"Considerare la laparoscopia in caso di sospetto persistente ed efficacia insufficiente della terapia medica."
+					]
+				},
+				{
+					"note": [
+						"Un'ecografia o una risonanza magnetica normali non escludono l'endometriosi.",
+						"Gli esami del sangue, incluso il CA-125, non sono raccomandati per porre la diagnosi."
+					]
+				}
+			]
+		},
+		{
+			"title": "Trattamento e farmaci",
+			"blocks": [
+				{
+					"heading": "Terapia farmacologica di prima linea",
+					"text": "Il trattamento viene adattato ai sintomi, al desiderio di gravidanza e alle preferenze della paziente.",
+					"items": [
+						"FANS e/o paracetamolo per alleviare il dolore.",
+						"Contraccezione ormonale combinata, eventualmente in regime continuo.",
+						"Progestinici, inclusa la spirale ormonale."
+					]
+				},
+				{
+					"heading": "Trattamento in caso di efficacia insufficiente",
+					"items": [
+						"Considerare una terapia ormonale alternativa.",
+						"Considerare agonisti o antagonisti del GnRH come terapia di seconda linea.",
+						"Considerare l'aggiunta di una terapia add-back, se indicata.",
+						"Considerare il trattamento chirurgico in caso di disturbi persistenti.",
+						"Considerare una terapia del dolore multidisciplinare."
+					]
+				},
+				{
+					"note": [
+						"In caso di desiderio attivo di gravidanza, la strategia terapeutica deve essere adattata. La soppressione ormonale non migliora la fertilità."
+					]
+				}
+			]
+		},
+		{
+			"title": "Raccomandazioni",
+			"blocks": [
+				{
+					"text": "Raccomandazioni basate sulle linee guida cliniche.",
+					"items": [
+						"Personalizzare il trattamento.",
+						"Raccomandare la registrazione regolare del dolore e degli altri sintomi.",
+						"Monitorare l'efficacia del trattamento e gli effetti collaterali.",
+						"Valutare l'impatto sulla qualità di vita, sul lavoro e sulle attività quotidiane.",
+						"Valutare il desiderio di gravidanza ed eventuali problemi di fertilità.",
+						"Considerare la fisioterapia e una terapia del dolore multidisciplinare in caso di disturbi di lunga durata.",
+						"Inviare al ginecologo in caso di sintomi persistenti o efficacia insufficiente del trattamento.",
+						"Inviare a un centro specializzato in caso di sospetta endometriosi profonda o estesa.",
+						"Considerare una terapia ormonale dopo l'intervento chirurgico se non si desidera una gravidanza nell'immediato."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Fonti scientifiche:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

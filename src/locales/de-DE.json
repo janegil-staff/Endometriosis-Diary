@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Noch keine Besuche erfasst.",
 	"ADMIN_NO_DATABASE": "Es ist keine Datenbank verbunden, daher bleiben die Zahlen nur bis zum Neustart des Servers erhalten. Verbinde MongoDB (MONGODB_URI) / Upstash Redis in Vercel, um sie zu behalten.",
 	"ADMIN_LOAD_ERROR": "Die Zahlen konnten nicht geladen werden.",
-	"ADMIN_PRIVACY_NOTE": "Besucher der Startseite werden ohne Cookies gezählt. Wer die Sprache wechselt, wird in jeder angezeigten Sprache gezählt."
+	"ADMIN_PRIVACY_NOTE": "Besucher der Startseite werden ohne Cookies gezählt. Wer die Sprache wechselt, wird in jeder angezeigten Sprache gezählt.",
+	"GUIDELINES": [
+		{
+			"title": "Diagnosestellung",
+			"blocks": [
+				{
+					"text": "Endometriose bei einem oder mehreren der folgenden Symptome in Betracht ziehen:",
+					"items": [
+						"Ausgeprägte Menstruationsschmerzen.",
+						"Chronische Beckenschmerzen.",
+						"Schmerzen beim Geschlechtsverkehr.",
+						"Schmerzen bei der Defäkation oder Miktion.",
+						"Infertilität.",
+						"Zyklusabhängige Darm- oder Blasenbeschwerden."
+					]
+				},
+				{
+					"heading": "Diagnostische Abklärung:",
+					"items": [
+						"Symptome und Anamnese erfassen.",
+						"Gynäkologische Untersuchung durchführen und transvaginalen Ultraschall erwägen.",
+						"MRT bei Verdacht auf tief infiltrierende Endometriose erwägen.",
+						"Laparoskopie bei anhaltendem Verdacht und unzureichender Wirkung der medikamentösen Therapie erwägen."
+					]
+				},
+				{
+					"note": [
+						"Ein unauffälliger Befund in Ultraschall oder MRT schließt eine Endometriose nicht aus.",
+						"Blutuntersuchungen, einschließlich CA-125, werden zur Diagnosestellung nicht empfohlen."
+					]
+				}
+			]
+		},
+		{
+			"title": "Behandlung und Medikamente",
+			"blocks": [
+				{
+					"heading": "Medikamentöse Erstlinientherapie",
+					"text": "Die Behandlung wird an Symptome, Kinderwunsch und Präferenzen der Patientin angepasst.",
+					"items": [
+						"NSAR und/oder Paracetamol zur Schmerzlinderung.",
+						"Kombinierte hormonelle Kontrazeptiva, gegebenenfalls als kontinuierliche Einnahme.",
+						"Gestagene, einschließlich Hormonspirale."
+					]
+				},
+				{
+					"heading": "Behandlung bei unzureichender Wirkung",
+					"items": [
+						"Alternative hormonelle Therapie erwägen.",
+						"GnRH-Agonisten oder GnRH-Antagonisten als Zweitlinientherapie erwägen.",
+						"Gegebenenfalls zusätzliche Add-back-Therapie erwägen.",
+						"Operative Behandlung bei anhaltenden Beschwerden erwägen.",
+						"Interdisziplinäre Schmerztherapie erwägen."
+					]
+				},
+				{
+					"note": [
+						"Bei aktivem Kinderwunsch muss die Behandlungsstrategie angepasst werden. Eine hormonelle Suppression verbessert die Fertilität nicht."
+					]
+				}
+			]
+		},
+		{
+			"title": "Empfehlungen",
+			"blocks": [
+				{
+					"text": "Empfehlungen auf Grundlage klinischer Leitlinien.",
+					"items": [
+						"Behandlung individuell anpassen.",
+						"Regelmäßige Erfassung von Schmerzen und anderen Symptomen empfehlen.",
+						"Behandlungswirkung und Nebenwirkungen nachverfolgen.",
+						"Auswirkungen auf Lebensqualität, Arbeit und Alltagsaktivitäten erfassen.",
+						"Kinderwunsch und mögliche Fertilitätsprobleme erfassen.",
+						"Physiotherapie und interdisziplinäre Schmerztherapie bei langanhaltenden Beschwerden erwägen.",
+						"Bei anhaltenden Symptomen oder unzureichender Behandlungswirkung an die Gynäkologie überweisen.",
+						"Bei Verdacht auf tief infiltrierende oder ausgedehnte Endometriose an ein spezialisiertes Zentrum überweisen.",
+						"Nach einer Operation hormonelle Therapie erwägen, wenn keine baldige Schwangerschaft gewünscht ist."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Fachliche Quellen:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

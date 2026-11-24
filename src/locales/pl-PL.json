@@ -184,5 +184,97 @@
 	"ADMIN_NO_DATA": "Nie zarejestrowano jeszcze żadnych wizyt.",
 	"ADMIN_NO_DATABASE": "Nie podłączono bazy danych, więc liczby są przechowywane tylko do ponownego uruchomienia serwera. Podłącz MongoDB (MONGODB_URI) / Upstash Redis w Vercel, aby je zachować.",
 	"ADMIN_LOAD_ERROR": "Nie udało się wczytać liczb.",
-	"ADMIN_PRIVACY_NOTE": "Odwiedzający stronę główną są liczeni bez plików cookie. Osoba zmieniająca język jest liczona w każdym języku, który ogląda."
+	"ADMIN_PRIVACY_NOTE": "Odwiedzający stronę główną są liczeni bez plików cookie. Osoba zmieniająca język jest liczona w każdym języku, który ogląda.",
+	"GUIDELINES": [
+		{
+			"title": "Jak postawić diagnozę",
+			"blocks": [
+				{
+					"text": "Rozważ endometriozę w przypadku jednego lub kilku z następujących objawów:",
+					"items": [
+						"Nasilone bóle menstruacyjne.",
+						"Przewlekły ból miednicy.",
+						"Ból podczas stosunku płciowego.",
+						"Ból przy defekacji lub oddawaniu moczu.",
+						"Niepłodność.",
+						"Objawy ze strony jelit lub dróg moczowych związane z cyklem."
+					]
+				},
+				{
+					"heading": "Diagnostyka:",
+					"items": [
+						"Oceń objawy i zbierz wywiad.",
+						"Przeprowadź badanie ginekologiczne i rozważ USG przezpochwowe.",
+						"Rozważ rezonans magnetyczny w przypadku podejrzenia endometriozy głębokiej.",
+						"Rozważ laparoskopię przy utrzymującym się podejrzeniu i niewystarczającej skuteczności leczenia farmakologicznego."
+					]
+				},
+				{
+					"note": [
+						"Prawidłowy wynik USG lub rezonansu magnetycznego nie wyklucza endometriozy.",
+						"Badania krwi, w tym CA-125, nie są zalecane do postawienia diagnozy."
+					]
+				}
+			]
+		},
+		{
+			"title": "Leczenie i leki",
+			"blocks": [
+				{
+					"heading": "Leczenie farmakologiczne pierwszego rzutu",
+					"text": "Leczenie dostosowuje się do objawów, planów prokreacyjnych i preferencji pacjentki.",
+					"items": [
+						"NLPZ i/lub paracetamol w celu łagodzenia bólu.",
+						"Złożona antykoncepcja hormonalna, ewentualnie w schemacie ciągłym.",
+						"Progestageny, w tym hormonalna wkładka wewnątrzmaciczna."
+					]
+				},
+				{
+					"heading": "Leczenie przy niewystarczającej skuteczności",
+					"items": [
+						"Rozważ inne leczenie hormonalne.",
+						"Rozważ agonistów lub antagonistów GnRH jako leczenie drugiego rzutu.",
+						"Rozważ dołączenie terapii add-back, jeśli jest wskazana.",
+						"Rozważ leczenie operacyjne przy utrzymujących się dolegliwościach.",
+						"Rozważ interdyscyplinarne leczenie bólu."
+					]
+				},
+				{
+					"note": [
+						"W przypadku aktywnych starań o ciążę strategię leczenia należy dostosować. Supresja hormonalna nie poprawia płodności."
+					]
+				}
+			]
+		},
+		{
+			"title": "Zalecenia",
+			"blocks": [
+				{
+					"text": "Zalecenia oparte na wytycznych klinicznych.",
+					"items": [
+						"Dostosuj leczenie indywidualnie.",
+						"Zalecaj regularne zapisywanie bólu i innych objawów.",
+						"Monitoruj skuteczność leczenia i działania niepożądane.",
+						"Oceń wpływ na jakość życia, pracę i codzienne aktywności.",
+						"Oceń plany prokreacyjne i ewentualne problemy z płodnością.",
+						"Rozważ fizjoterapię i interdyscyplinarne leczenie bólu przy długotrwałych dolegliwościach.",
+						"Skieruj do ginekologa przy utrzymujących się objawach lub niewystarczającej skuteczności leczenia.",
+						"Skieruj do wyspecjalizowanego ośrodka w przypadku podejrzenia endometriozy głębokiej lub rozległej.",
+						"Rozważ leczenie hormonalne po operacji, jeśli ciąża nie jest planowana w najbliższym czasie."
+					]
+				}
+			]
+		}
+	],
+	"GUIDELINES_SOURCES_TITLE": "Źródła naukowe:",
+	"GUIDELINES_SOURCES": [
+		{
+			"label": "ESHRE – Guideline Endometriosis",
+			"url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline"
+		},
+		{
+			"label": "NICE – Endometriosis: diagnosis and management",
+			"url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+		}
+	]
 }

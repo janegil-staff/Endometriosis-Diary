@@ -4,6 +4,7 @@
 import Background from "@/components/landing/Background";
 import CodeCard from "@/components/landing/CodeCard";
 import FrontImage from "@/components/landing/FrontImage";
+import GuidelineAccordions from "@/components/landing/GuidelineAccordions";
 import LanguagePicker from "@/components/landing/LanguagePicker";
 import ReadMoreButton from "@/components/landing/ReadMoreButton";
 import StoreLinks from "@/components/landing/StoreLinks";
@@ -43,6 +44,7 @@ export default function LandingPage() {
 
         <div className="mx-auto w-full max-w-md self-start lg:col-start-2 lg:row-start-2 lg:mx-0 lg:max-w-none">
           <CodeCard />
+          <GuidelineAccordions className="mt-4" />
         </div>
 
         <div className="flex flex-col items-center lg:col-start-1 lg:row-start-3 lg:w-[75%] lg:items-start lg:justify-self-end">
