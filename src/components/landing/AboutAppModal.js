@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { useLocale } from "@/components/LocaleProvider";
 import { DEFAULT_LOCALE, getImageFolder } from "@/lib/i18n";
 
-export const ABOUT_PAGE_COUNT = 9;
+export const ABOUT_PAGE_COUNT = 10;
 const FALLBACK_IMAGE_LOCALE = DEFAULT_LOCALE;
 
 const imageSrc = (locale, page) => `/images/about-app/${getImageFolder(locale)}/${String(page).padStart(2, "0")}.webp`;

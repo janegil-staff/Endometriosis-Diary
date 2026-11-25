@@ -47,7 +47,7 @@ export default function LandingPage() {
           <GuidelineAccordions className="mt-4" />
         </div>
 
-        <div className="flex flex-col items-center lg:col-start-1 lg:row-start-3 lg:w-[75%] lg:items-start lg:justify-self-end">
+        <div className="flex flex-col items-center lg:col-start-1 lg:row-start-3 lg:-mt-4 lg:w-[75%] lg:items-start lg:justify-self-end">
           {/* "Read more about the app" appears once the about pages have texts (ABOUT_PAGE_1_TITLE …)
               and screenshots in /public/images/about-app/<folder>/01.webp … */}
           {t.ABOUT_PAGE_1_TITLE && <ReadMoreButton />}
