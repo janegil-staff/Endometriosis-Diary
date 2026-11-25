@@ -3,6 +3,7 @@
 
 import Background from "@/components/landing/Background";
 import CodeCard from "@/components/landing/CodeCard";
+import FitHeadline from "@/components/landing/FitHeadline";
 import FrontImage from "@/components/landing/FrontImage";
 import GuidelineAccordions from "@/components/landing/GuidelineAccordions";
 import LanguagePicker from "@/components/landing/LanguagePicker";
@@ -23,10 +24,10 @@ export default function LandingPage() {
           Desktop (lg+), like kolskalender: headline + text top-left, the image under it with
           "Read more" below, and the code card to the right of the image. */}
       <div className="grid w-full max-w-6xl grid-cols-1 gap-y-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,28rem)] lg:gap-x-6 xl:gap-x-8">
-        <header className="max-w-2xl text-center lg:col-start-1 lg:row-start-1 lg:w-[75%] lg:max-w-none lg:justify-self-end lg:text-start">
-          <h1 className="hyphens-auto font-serif text-3xl font-bold text-[#c8323f] [overflow-wrap:anywhere] sm:text-5xl">
+        <header className="max-w-2xl text-center lg:col-start-1 lg:row-start-1 lg:w-[75%] lg:max-w-none lg:justify-self-end lg:text-start [container-type:inline-size]">
+          <FitHeadline className="font-serif text-3xl font-bold text-[#c8323f] sm:text-5xl">
             {t.ENDOMETRIOSIS_DIARY}
-          </h1>
+          </FitHeadline>
           {t.LANDING_INTRO && (
             <p className="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">
               {t.LANDING_INTRO}
