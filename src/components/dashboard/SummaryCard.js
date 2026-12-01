@@ -4,11 +4,9 @@
 import { useMemo, useState } from "react";
 import { useLocale } from "@/components/LocaleProvider";
 import AdviceModal, { relevantAdvice } from "@/components/dashboard/AdviceModal";
-import CompareModal from "@/components/dashboard/CompareModal";
 import EndoLog from "@/components/dashboard/EndoLog";
 import Modal from "@/components/dashboard/Modal";
 import { MedicationModal, PreviousMedicationModal, medicationCount } from "@/components/dashboard/MedicationModals";
-import SummaryModal, { periodLabel, useSummaryOptions } from "@/components/dashboard/SummaryModal";
 import { addDays, indexRecords, rangeStats, startOfToday } from "@/components/dashboard/data";
 
 function MenuButton({ onClick, children, badge }) {
@@ -40,12 +38,11 @@ function Number({ label, value }) {
   );
 }
 
-// "Summary" in the right sidebar: the last 30 days, then summary table, before/after comparison, log, relevant advice and medication
+// "Summary" in the right sidebar: the last 30 days, then log, relevant advice and medication
 export default function SummaryCard({ patient }) {
   const { t } = useLocale();
   const byDate = useMemo(() => indexRecords(patient?.records), [patient]);
-  const [options, setOption] = useSummaryOptions();
-  const [open, setOpen] = useState(null); // "summary" | "compare" | "log" | "advice" | "medication" | "previous"
+  const [open, setOpen] = useState(null); // "log" | "advice" | "medication" | "previous"
   const close = () => setOpen(null);
   const last30 = rangeStats(byDate, addDays(startOfToday(), -29), 30);
 
@@ -63,10 +60,6 @@ export default function SummaryCard({ patient }) {
       </div>
 
       <div className="mt-5 space-y-3">
-        <MenuButton onClick={() => setOpen("summary")}>
-          {t.SUM_TITLE} · {periodLabel(t, options.period)}
-        </MenuButton>
-        <MenuButton onClick={() => setOpen("compare")}>{t.SUM_BTN_COMPARE}</MenuButton>
         <MenuButton onClick={() => setOpen("log")} badge={patient?.records?.length ?? 0}>
           {t.SUM_BTN_LOG}
         </MenuButton>
@@ -81,8 +74,6 @@ export default function SummaryCard({ patient }) {
         </MenuButton>
       </div>
 
-      <SummaryModal open={open === "summary"} onClose={close} byDate={byDate} options={options} setOption={setOption} />
-      <CompareModal open={open === "compare"} onClose={close} byDate={byDate} />
       <Modal open={open === "log"} onClose={close} title={t.LOG_TITLE} fullHeight>
         <EndoLog patient={patient} />
       </Modal>
