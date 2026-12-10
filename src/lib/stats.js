@@ -10,6 +10,7 @@
 // IP address + browser, which can't be turned back into either.
 
 import { createHash } from "node:crypto";
+import { addDays, dayOf } from "symptomkit";
 import { DICTIONARIES, isSupported } from "@/lib/i18n";
 import { hashToObject, hasDatabase as hasRedis, pipeline } from "@/lib/statsStore";
 import { hasMongo, mongoClick, mongoLoginAttempt, mongoRaw, mongoVisit } from "@/lib/statsMongo";
@@ -25,13 +26,12 @@ const SALT = process.env.STATS_SALT ?? process.env.ADMIN_SECRET ?? "endometriosi
 const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|monitor/i;
 
 // "2026-11-10" in Norwegian time
-const dayKey = (date = new Date()) =>
-  new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(date);
+const dayKey = (date = new Date()) => dayOf(date, { timeZone: TZ });
 
 // The last `n` days, oldest first
 function lastDays(n) {
-  const [y, m, d] = dayKey().split("-").map(Number); // today in Norway, then plain calendar maths
-  return Array.from({ length: n }, (_, i) => new Date(Date.UTC(y, m - 1, d - (n - 1 - i))).toISOString().slice(0, 10));
+  const today = dayKey(); // today in Norway, then plain calendar maths
+  return Array.from({ length: n }, (_, i) => addDays(today, -(n - 1 - i)));
 }
 
 const clientIp = (request) =>

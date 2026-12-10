@@ -1,6 +1,11 @@
 // src/components/dashboard/data.js
 // Pure helpers for the patient data returned by /api/patients/details/json
 //
+// Day handling (today, stepping through days) uses symptomkit: days are "YYYY-MM-DD"
+// strings and day arithmetic is exact calendar maths, so a clock change can never move a day.
+
+import { addDays as addToDay, isDay, today as todayIn } from "symptomkit";
+//
 // How the app stores a day (checked against the app's January 2026 screen for the sample user):
 //   intensity 1 = no pain, 2 = light, 3 = medium, 4 = heavy, 5 = extreme
 //   period    1 = no bleeding, 2–5 = bleeding from light to heavy
@@ -36,9 +41,10 @@ export const pad = (n) => String(n).padStart(2, "0");
 export const toDateKey = (y, m, d) => `${y}-${pad(m + 1)}-${pad(d)}`; // m is 0-based
 export const monthKey = (y, m) => `${y}-${pad(m + 1)}`;
 
+// Today's date in the browser's own time zone, e.g. "2026-12-10"
 export function todayKey() {
   const now = new Date();
-  return toDateKey(now.getFullYear(), now.getMonth(), now.getDate());
+  return todayIn({ now, offsetMinutes: -now.getTimezoneOffset() });
 }
 
 export const indexRecords = (records = []) => new Map(records.map((r) => [String(r.date).slice(0, 10), r]));
@@ -202,8 +208,10 @@ export function rangeStats(byDate, start, days) {
     lowMood: 0,
     symptoms: Object.fromEntries(SYMPTOMS.map((x) => [x.field, 0])),
   };
+  const first = keyOf(start);
+  if (!isDay(first)) return s; // e.g. an invalid date: no record can match
   for (let i = 0; i < days; i++) {
-    const r = byDate.get(keyOf(addDays(start, i)));
+    const r = byDate.get(addToDay(first, i));
     if (!r) continue;
     s.registered += 1;
     const level = painLevel(r);

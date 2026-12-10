@@ -2,6 +2,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { addDays, monthRange as monthDays, weekdayOf } from "symptomkit";
 import { useLocale } from "@/components/LocaleProvider";
 import {
   CALENDAR_VIEWS,
@@ -12,6 +13,7 @@ import {
   hasBleeding,
   hasMedication,
   indexRecords,
+  monthKey,
   monthRange,
   monthStats,
   toDateKey,
@@ -73,8 +75,8 @@ export default function CalendarCard({ patient }) {
   }, [locale]);
   const longDate = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric" });
 
-  const daysInMonth = new Date(year, month + 1, 0).getDate();
-  const offset = (new Date(year, month, 1).getDay() + 6) % 7; // Monday first
+  const { first: firstOfMonth, days: daysInMonth } = monthDays(monthKey(year, month));
+  const offset = weekdayOf(firstOfMonth) - 1; // Monday first
   const today = todayKey();
   const s = monthStats(byDate, year, month);
   const vs = viewMonthStats(byDate, year, month, view);
@@ -83,12 +85,10 @@ export default function CalendarCard({ patient }) {
   // and keep the calendar on the month of the day shown
   const firstKey = range ? toDateKey(range.first.year, range.first.month, 1) : today;
   const stepDay = (step) => {
-    const [y, m, d] = openDay.split("-").map(Number);
-    const next = new Date(y, m - 1, d + step);
-    const key = toDateKey(next.getFullYear(), next.getMonth(), next.getDate());
+    const key = addDays(openDay, step);
     if (key > today || key < firstKey) return;
     setOpenDay(key);
-    setShown({ year: next.getFullYear(), month: next.getMonth() });
+    setShown({ year: Number(key.slice(0, 4)), month: Number(key.slice(5, 7)) - 1 });
   };
 
   return (

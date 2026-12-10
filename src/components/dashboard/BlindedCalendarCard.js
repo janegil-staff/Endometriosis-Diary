@@ -2,8 +2,9 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { monthRange as monthDays, weekdayOf } from "symptomkit";
 import { useLocale } from "@/components/LocaleProvider";
-import { indexRecords, monthRange, toDateKey, todayKey } from "@/components/dashboard/data";
+import { indexRecords, monthKey, monthRange, toDateKey, todayKey } from "@/components/dashboard/data";
 import { ChevronIcon } from "@/components/dashboard/icons";
 
 // One flat colour for every registered day – no pain colours, period, medication or notes
@@ -35,8 +36,8 @@ export default function BlindedCalendarCard({ patient }) {
   }, [locale]);
   const longDate = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric" });
 
-  const daysInMonth = new Date(year, month + 1, 0).getDate();
-  const offset = (new Date(year, month, 1).getDay() + 6) % 7; // Monday first
+  const { first: firstOfMonth, days: daysInMonth } = monthDays(monthKey(year, month));
+  const offset = weekdayOf(firstOfMonth) - 1; // Monday first
   const today = todayKey();
 
   return (

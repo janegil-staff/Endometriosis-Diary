@@ -12,7 +12,8 @@
     "mongodb": "^6.22.0",
     "next": "16.4.1",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "symptomkit": "1.0.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "^4",

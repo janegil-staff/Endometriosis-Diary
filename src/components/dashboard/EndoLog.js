@@ -2,6 +2,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { addDays as addToDay, daysBetween, isDay } from "symptomkit";
 import { useLocale } from "@/components/LocaleProvider";
 import { CARD, Checkbox, CopyButton, SECTION_TITLE } from "@/components/dashboard/ui";
 import { AcuteIcon, ChevronIcon, FaceIcon, NoteIcon } from "@/components/dashboard/icons";
@@ -21,11 +22,11 @@ import {
   hasBleeding,
   hasMedication,
   indexRecords,
-  keyOf,
   lowMood,
   painLevel,
   rangeStats,
   startOfToday,
+  todayKey,
 } from "@/components/dashboard/data";
 
 const TIMELINE_DAYS = 90;
@@ -197,7 +198,8 @@ export default function EndoLog({ patient }) {
 
   // Key numbers
   const lastPain = painKeys[0] ? parseKey(painKeys[0]) : null;
-  const daysSince = lastPain ? Math.round((today - lastPain) / 86400000) : null;
+  // Whole days as calendar maths; a key that isn't a real day (never sent by the API) the old way
+  const daysSince = lastPain ? (isDay(painKeys[0]) ? daysBetween(painKeys[0], todayKey()) : Math.round((today - lastPain) / 86400000)) : null;
   const last30 = rangeStats(byDate, addDays(today, -29), 30);
 
   // Search in notes (when shared) and medicine names
@@ -255,8 +257,9 @@ export default function EndoLog({ patient }) {
         <h3 className={SECTION_TITLE}>{fill(t.LOG_TIMELINE, { n: TIMELINE_DAYS })}</h3>
         <div className="mt-3 flex gap-[2px]" dir="ltr">
           {Array.from({ length: TIMELINE_DAYS }, (_, i) => {
-            const d = addDays(today, i - TIMELINE_DAYS + 1);
-            const r = byDate.get(keyOf(d));
+            const key = addToDay(todayKey(), i - TIMELINE_DAYS + 1);
+            const d = parseKey(key);
+            const r = byDate.get(key);
             const level = painLevel(r);
             return (
               <div key={i} className="flex min-w-0 flex-1 flex-col items-center gap-[3px]" title={`${shortDate.format(d)}${r ? ` · ${t[INTENSITY[level]?.key] ?? ""}` : ""}`}>
